@@ -1,0 +1,4 @@
+
+> hanamesh-recommender@0.1.0-rc.5 preflight $HOME/.cache/hanamesh-runs/METADATA-DEVKIT-VENDOR-RECOMMENDER-01/preflight/hanamesh-recommender
+> node scripts/preflight.mjs
+
